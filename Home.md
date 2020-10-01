@@ -3,4 +3,4 @@ OpenMP es una API que permite dotar a los programas escritos en C, C++ y Fortran
 
 En el presente se exploran los resultados de emplear openMp en operaciones con matrices, así como en manipulación de imagenes; todo ello en la Raspberry pi 4 corriendo el sistema operativo Raspbian Buster.
 
-# Instalación
+### Instalación
