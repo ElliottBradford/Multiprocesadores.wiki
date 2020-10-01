@@ -123,3 +123,27 @@ omp_set_num_threads(NUM_THREADS);
 return 0;
 }
 ```
+
+`#pragma omp for`\
+Iteraciones distribuidas sobre los threads.
+
+
+```
+#include <stdio.h>
+#include <stdlib.h>
+#include <omp.h>
+
+#define NUM_THREADS 10
+
+int main(){
+omp_set_num_threads(NUM_THREADS);
+#pragma omp parallel
+{
+ #pragma omp for
+  for(int i = 0; i < n; i++){
+   //loop code
+  }
+}
+return 0;
+}
+```
