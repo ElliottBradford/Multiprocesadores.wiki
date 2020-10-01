@@ -34,3 +34,6 @@ return 0;
 ```
 
 Donde la variable `time` almacena el tiempo de ejecución en segundos.
+
+**3. Número de threads**
+La principal fortaleza de OpenMp es el dotar a los programas de concurrencia, para ello el primer paso es establecer el número de threads que se van a usar en el programa, para ello se establece una variable que apunte al valor deseado, se muestra un ejemplo de aplicación a continuación:
