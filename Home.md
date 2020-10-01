@@ -74,3 +74,6 @@ omp_set_num_threads(NUM_THREADS);
 return 0;
 }
 ```
+
+`#pragma omp sections`\
+Permite que diferentes threads realicen diferentes trabajos. Permite especificar diferentes regiones de código, las cuales seran ejecutadas por cada uno de los thread. Cada sección debe ser completamente indepente de las otras. Cada bloque se ejecuta una sola vez por thread asignado.
