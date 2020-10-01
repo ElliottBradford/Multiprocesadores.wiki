@@ -128,7 +128,7 @@ return 0;
 Iteraciones distribuidas sobre los threads.
 
 
-```
+```C
 #include <stdio.h>
 #include <stdlib.h>
 #include <omp.h>
