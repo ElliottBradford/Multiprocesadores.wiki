@@ -48,6 +48,7 @@ La principal fortaleza de OpenMp es el dotar a los programas de concurrencia, pa
 int main(){
 omp_set_num_threads(NUM_THREADS);
 //Code
+return 0;
 }
 ```
 
