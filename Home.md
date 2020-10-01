@@ -53,3 +53,6 @@ return 0;
 ```
 
 Para el caso mostrado se desarrolla un programa que hace uso de 10 threads.
+
+**4. Directivas** \n
+`#pragma omp parallel` 
