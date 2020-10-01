@@ -117,7 +117,7 @@ omp_set_num_threads(NUM_THREADS);
 {
  #pragma omp single
  {
-  //Code to be executed by the thread
+  //Code to be executed by a single thread
  }
 }
 return 0;
