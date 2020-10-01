@@ -12,14 +12,12 @@ A continuación se describen los elementos que son necesarios conocer para hacer
 **1. Librerías**
 Adicional a las librerias estandar de C (o a las que requiera cualquier aplicación en específico) se debe agregar la siguiente librería:
 
-`C
-#include <omp.h>
-`
+`#include <omp.h>`
 
 **2. Control de tiempo**
 Entre las funciones con las que cuenta OpenMp esta el obtener el tiempo, esto resulta de utilidad para cuantificar el tiempo que le toma ejecutar a cierto segmento del código, para hacer uso de esta función se muestra el ejemplo siguiente:
 
-```
+```C
 #include <stdio.h>
 #include <stdlib.h>
 #include <omp.h>
@@ -40,7 +38,7 @@ Donde la variable `time` almacena el tiempo de ejecución en segundos.
 **3. Número de threads**
 La principal fortaleza de OpenMp es el dotar a los programas de concurrencia, para ello el primer paso es establecer el número de threads que se van a usar en el programa, para ello se establece una variable que apunte al valor deseado (si el número de threads solicitados excede el número de threads físicos con los que cuenta el equipo, estos se compensaran con threads virtuales), se muestra un ejemplo de aplicación a continuación:
 
-```
+```C
 #include <stdio.h>
 #include <stdlib.h>
 #include <omp.h>
@@ -60,7 +58,7 @@ Para el caso mostrado se desarrolla un programa que hace uso de 10 threads.
 `#pragma omp parallel`\
 Es la directiva principal de OpenMp, permite la ejecución del código mediante los threads establecidos anteriormente, por si sola permite que el código en su interior sea ejecutado por cada uno de los threads.
 
-```
+```C
 #include <stdio.h>
 #include <stdlib.h>
 #include <omp.h>
@@ -80,7 +78,7 @@ return 0;
 `#pragma omp sections`\
 Permite que diferentes threads realicen diferentes trabajos. Permite especificar diferentes regiones de código, las cuales seran ejecutadas por cada uno de los thread. Cada sección debe ser completamente indepente de las otras. Cada bloque se ejecuta una sola vez por thread asignado.
 
-```
+```C
 #include <stdio.h>
 #include <stdlib.h>
 #include <omp.h>
@@ -106,7 +104,7 @@ return 0;
 `#pragma omp single`\
 Se asigna a un sólo thread una actividad única. La intención es inicializar un proceso.
 
-```
+```C
 #include <stdio.h>
 #include <stdlib.h>
 #include <omp.h>
