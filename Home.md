@@ -1,2 +1,2 @@
 ## OpenMp 
-OpenMP es una API que permite dotar a los programas escritos en C, C++ y Fortran de concurrencia. La importancia de OpenMP yace en que permite incrementar la eficiencia de programas cuya naturaleza secuencial o iterativa pueda representar un conflicto para la aplicaci´on que se esta persiguiendo.
+OpenMP es una API que permite dotar a los programas escritos en C, C++ y Fortran de concurrencia. La importancia de OpenMP yace en que permite incrementar la eficiencia de programas cuya naturaleza secuencial o iterativa pueda representar un conflicto para la aplicación que se esta persiguiendo.
