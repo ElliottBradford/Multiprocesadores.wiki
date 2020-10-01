@@ -77,3 +77,25 @@ return 0;
 
 `#pragma omp sections`\
 Permite que diferentes threads realicen diferentes trabajos. Permite especificar diferentes regiones de código, las cuales seran ejecutadas por cada uno de los thread. Cada sección debe ser completamente indepente de las otras. Cada bloque se ejecuta una sola vez por thread asignado.
+
+```
+#include <stdio.h>
+#include <stdlib.h>
+#include <omp.h>
+
+#define NUM_THREADS 10
+
+int main(){
+omp_set_num_threads(NUM_THREADS);
+#pragma omp parallel{
+#pragma omp sections{
+#pragma omp section
+(void)funcA();
+}
+#pragma omp section
+(void)funcB();
+}
+}
+return 0;
+}
+```
