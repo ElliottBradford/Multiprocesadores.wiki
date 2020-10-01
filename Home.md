@@ -100,3 +100,26 @@ omp_set_num_threads(NUM_THREADS);
 return 0;
 }
 ```
+
+`#pragma omp single`\
+Se asigna a un sólo thread una actividad única. La intención es inicializar un proceso.
+
+```
+#include <stdio.h>
+#include <stdlib.h>
+#include <omp.h>
+
+#define NUM_THREADS 10
+
+int main(){
+omp_set_num_threads(NUM_THREADS);
+#pragma omp parallel
+{
+ #pragma omp single
+ {
+  //Code to be executed by the thread
+ }
+}
+return 0;
+}
+```
