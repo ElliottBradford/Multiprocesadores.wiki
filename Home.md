@@ -26,7 +26,7 @@ double t1, t2, time;
 
 int main(){
 t1 = omp_get_wtime();
-//Code to check excecution time
+//Code to check execution time
 t2 = omp_get_wtime();
 time = t2 - t1;
 return 0;
