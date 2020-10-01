@@ -13,3 +13,22 @@ A continuación se describen los elementos que son necesarios conocer para hacer
 Adicional a las librerias estandar de C (o a las que requiera cualquier aplicación en específico) se debe agregar la siguiente librería:
 
 `#include <omp.h>`
+
+**2. Control de tiempo**
+Entre las funciones con las que cuenta OpenMp esta el obtener el tiempo, esto resulta de utilidad para cuantificar el tiempo que le toma ejecutar a cierto segmento del código, para hacer uso de esta función se muestra el ejemplo siguiente:
+
+`
+#include <stdio.h>
+#include <stdlib.h>
+#include <omp.h>
+
+double t1, t2, time;
+
+int main(){
+t1 = omp_get_wtime();
+//Code to check excecution time
+t2 = omp_get_wtime();
+time = t2 - t1;
+return 0;
+}
+`
