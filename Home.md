@@ -12,7 +12,9 @@ A continuación se describen los elementos que son necesarios conocer para hacer
 **1. Librerías**
 Adicional a las librerias estandar de C (o a las que requiera cualquier aplicación en específico) se debe agregar la siguiente librería:
 
-`#include <omp.h>`
+`C
+#include <omp.h>
+`
 
 **2. Control de tiempo**
 Entre las funciones con las que cuenta OpenMp esta el obtener el tiempo, esto resulta de utilidad para cuantificar el tiempo que le toma ejecutar a cierto segmento del código, para hacer uso de esta función se muestra el ejemplo siguiente:
