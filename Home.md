@@ -92,7 +92,7 @@ omp_set_num_threads(NUM_THREADS);
   #pragma omp section
    (void)funcA();
   #pragma omp section
-  (void)funcB();
+   (void)funcB();
  }
 }
 return 0;
