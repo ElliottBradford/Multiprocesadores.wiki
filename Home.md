@@ -8,3 +8,8 @@ Debido a que Raspbian es un sistema basado en Linux, este ya cuenta con OpenMp e
 
 ### Uso
 A continuación se describen los elementos que son necesarios conocer para hacer uso de la API de OpenMp:
+
+1.Librerías
+Adicional a las librerias estandar de C (o a las que requiera cualquier aplicación en específico) se debe agregar la siguiente librería:
+
+`#include <omp.h>`
