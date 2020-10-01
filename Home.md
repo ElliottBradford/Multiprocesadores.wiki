@@ -58,3 +58,19 @@ Para el caso mostrado se desarrolla un programa que hace uso de 10 threads.
 `#pragma omp parallel`\
 Es la directiva principal de OpenMp, permite la ejecución del código mediante los threads establecidos anteriormente, por si sola su código en su interior será ejecutado por cada uno de los threads.
 
+```
+#include <stdio.h>
+#include <stdlib.h>
+#include <omp.h>
+
+#define NUM_THREADS 10
+
+int main(){
+omp_set_num_threads(NUM_THREADS);
+#pragma omp parallel
+{
+//Code to be executed by each thread
+}
+return 0;
+}
+```
