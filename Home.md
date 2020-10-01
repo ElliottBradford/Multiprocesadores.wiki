@@ -88,13 +88,12 @@ Permite que diferentes threads realicen diferentes trabajos. Permite especificar
 int main(){
 omp_set_num_threads(NUM_THREADS);
 #pragma omp parallel{
-#pragma omp sections{
-#pragma omp section
-(void)funcA();
-}
-#pragma omp section
-(void)funcB();
-}
+ #pragma omp sections{
+  #pragma omp section
+   (void)funcA();
+  #pragma omp section
+  (void)funcB();
+ }
 }
 return 0;
 }
