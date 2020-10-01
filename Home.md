@@ -5,3 +5,6 @@ En el presente se exploran los resultados de emplear openMp (en el lenguaje C) e
 
 ### Instalación
 Debido a que Raspbian es un sistema basado en Linux, este ya cuenta con OpenMp en el compilador de C, por lo que ya no es necesario efectuar pasos adicionales para concretar su instlación.
+
+### Uso
+A continuación se describen los elementos que son necesarios conocer para hacer uso de la API de OpenMp:
