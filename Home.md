@@ -37,3 +37,18 @@ Donde la variable `time` almacena el tiempo de ejecución en segundos.
 
 **3. Número de threads**
 La principal fortaleza de OpenMp es el dotar a los programas de concurrencia, para ello el primer paso es establecer el número de threads que se van a usar en el programa, para ello se establece una variable que apunte al valor deseado (si el número de threads solicitados excede el número de threads físicos con los que cuenta el equipo, estos se compensaran con threads virtuales), se muestra un ejemplo de aplicación a continuación:
+
+```
+#include <stdio.h>
+#include <stdlib.h>
+#include <omp.h>
+
+#define NUM_THREADS 10
+
+int main(){
+omp_set_num_threads(NUM_THREADS);
+//Code
+}
+```
+
+Para el caso mostrado se desarrolla un programa que hace uso de 10 threads.
