@@ -32,3 +32,5 @@ time = t2 - t1;
 return 0;
 }
 ```
+
+Donde la variable `time` almacena el tiempo de ejecución en segundos.
