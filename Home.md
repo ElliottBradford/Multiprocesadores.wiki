@@ -165,6 +165,4 @@ Permite determinar que secciones del programa son capaces de acceder a las varia
  for(i = 0; i < n; i++)
   b[i] = 2 * a[i];
 }
-return 0;
-}
 ```
