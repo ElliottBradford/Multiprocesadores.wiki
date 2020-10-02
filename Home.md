@@ -166,3 +166,5 @@ Permite determinar que secciones del programa son capaces de acceder a las varia
   b[i] = 2 * a[i];
 }
 ```
+
+Para este caso el programa fuera de la directiva `#pragma omp parallel` es capaz de acceder al contenido de las variables `n`, `a` y `b`; pero no a la variable `i`.
