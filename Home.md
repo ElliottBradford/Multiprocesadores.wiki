@@ -181,3 +181,8 @@ Retira las barreras temporales interpuestas por ciertos atributos de omp.
   //loop code
 }
 ```
+
+*_schedule_
+Indica la forma como se dividen las iteraciones del for entre los threads. Cuenta con la siguiente lista de parámetros:
+**_schedule(**static**, tamaño)
+Las iteraciones se dividen según el tamaño, y la asignación se hace estáticamente a los threads. Si no se indica el tamaño se divide por igual entre los threads.
