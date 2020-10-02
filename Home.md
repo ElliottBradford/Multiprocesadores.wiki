@@ -220,3 +220,5 @@ Si bien esta instrucción también entra en la categoria de constructor, se expl
  }
 }
 ```
+
+La importancia de esta claúsula radica en que se emplea en segmentos de código donde es importante que su ejecución respete su orden secuencial, por ejemplo la escritura a un archivo, edición de un aimágen, entre otros.
