@@ -264,4 +264,4 @@ a[i][j] = b[i][j] + 1;
 a[i][j+1] = b[i][j+1] + 1;
 ```
 
-Si bien las dos técnicas son diferentes entre sí, persiguen el mismo objetivo: evitar que el apuntador recorra toda el arreglo al editar una locación de memoria así como su subsecuente, lo que reduce el tiempo de ejecución.
+Si bien las dos técnicas son diferentes entre sí, persiguen el mismo objetivo: evitar que el apuntador recorra toda el arreglo (de manera innecesaria) al editar tanto una locación de memoria como su subsecuente, lo que reduce el tiempo de ejecución.
