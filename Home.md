@@ -225,7 +225,7 @@ La importancia de esta claúsula radica en que se emplea en segmentos de código
 
 Si bien existen más constructores y claúsulas, solo se muestran las más importantes y cuyo conocimiento es necesario para abordar los ejemplos de operaciones con matrices y transformación de imágenes (los cuales serán abordados más adelante).
 
-**6. Funciones especiales**
+**6. Funciones especiales**\
 `omp_get_num_threads()`\
 `omp_get_thread_num()`\
 Permiten identificar el número de threads en el proceso o bien el ID del thread que esta atendiendo la instrucción.
