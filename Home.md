@@ -201,3 +201,6 @@ Deja la decisión para el tiempo de ejecución, y se obtienen de la variable de 
  //loop code
 }
 ```
+
+*_ordered_
+Si bien esta instrucción también entra en la categoria de constructor, se explora su uso como claúsula. Esta claúsula permite que el código dentro del constructor se ejecute en el orden del for.\
