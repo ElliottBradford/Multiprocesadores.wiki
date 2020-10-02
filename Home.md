@@ -268,4 +268,4 @@ Si bien las dos técnicas son diferentes entre sí, persiguen el mismo objetivo:
 
 A continuación se muestran los ejemplos donde se apreciaran los beneficios del uso de OpenMp así como de las técnicas de acceso a memoria:
 
-[Operaciones con matrices](Operaciones con matrices) 
+[[Operaciones con matrices|Operaciones con matrices]] 
