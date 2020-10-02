@@ -172,3 +172,12 @@ Para este caso el programa fuera del constructor `#pragma omp parallel` es capaz
 _Constructor for_\
 *_nowait_
 Retira las barreras temporales interpuestas por ciertos atributos de omp.
+
+```C
+#pragma omp parallel
+{
+ #pragma omp for nowait
+ for(i = 0; i < n; i++)
+  //loop code
+}
+```
