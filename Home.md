@@ -203,4 +203,20 @@ Deja la decisión para el tiempo de ejecución, y se obtienen de la variable de 
 ```
 
 *_ordered_
-Si bien esta instrucción también entra en la categoria de constructor, se explora su uso como claúsula. Esta claúsula permite que el código dentro del constructor se ejecute en el orden del for.\
+Si bien esta instrucción también entra en la categoria de constructor, se explora su uso como claúsula. Esta claúsula permite que el código dentro del constructor se ejecute en el orden del `for`.
+
+```C
+#pragma omp parallel
+{
+ #pragma omp for ordered
+ for(i = 0; i < n; i++)
+ {
+  //Code 
+  #pragma omp ordered
+  {
+   //Code in for order
+  }
+  //Code
+ }
+}
+```
