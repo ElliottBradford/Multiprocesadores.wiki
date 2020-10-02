@@ -242,7 +242,17 @@ Hasta el momento se ha explorado el uso de openMp como herramienta para eficient
 ```C
 for(int j = 0; j < n; j++)
 for(int i = 0; i < n; i++)
-a[i][j] = b[i][j] + 1
+a[i][j] = b[i][j] + 1;
+```
+
+_Unrolled_
+
+```C
+for(int j = 0; j < n; j += 2)
+for(int i = 0; i < n; i++)
+a[i][j] = b[i][j] + 1;
+for(int i = 0; i < n; i++)
+a[i][j+1] = b[i][j+1] + 1;
 ```
 
 
