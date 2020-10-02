@@ -148,7 +148,8 @@ return 0;
 }
 ```
 
-**4. Claúsulas**
+**5. Claúsulas**
 Son atributos que tienen algunas funciones en omp.
 
-_Acceso a variables_ Permite determinar que secciones del programa son capaces de acceder a las variables dentro de los 
+_Acceso a variables_\
+Permite determinar que secciones del programa son capaces de acceder a las variables dentro de las directivas omp, para estas se emplean las palabras reservadas _shared_ y _private_. Ejemplo:
