@@ -168,3 +168,7 @@ Permite determinar que secciones del programa son capaces de acceder a las varia
 ```
 
 Para este caso el programa fuera del constructor `#pragma omp parallel` es capaz de acceder al contenido de las variables `n`, `a` y `b`; pero no a la variable `i`.
+
+_Constructor for_\
+*_nowait_
+Retira las barreras temporales interpuestas por ciertos atributos de omp.
