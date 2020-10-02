@@ -192,3 +192,12 @@ Las iteraciones se dividen según el tamaño y se asignan a los threads dinámic
 Las iteraciones se asignan dinámicamente a los threads pero con tamaños decrecientes, empezando en tamaño numiter/np y acabando en “tamaño”.\
 **_schedule(**runtime**)
 Deja la decisión para el tiempo de ejecución, y se obtienen de la variable de entorno OMP_SCHEDULE.\
+
+```C
+#pragma omp parallel
+{
+ #pragma omp for schedule(...)
+ for(i = 0; i < n; i++)
+ //loop code
+}
+```
