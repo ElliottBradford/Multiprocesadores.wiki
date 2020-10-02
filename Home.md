@@ -155,14 +155,6 @@ _Acceso a variables_\
 Permite determinar que secciones del programa son capaces de acceder a las variables dentro de las directivas omp, para estas se emplean las palabras reservadas _shared_ y _private_. Ejemplo:
 
 ```C
-#include <stdio.h>
-#include <stdlib.h>
-#include <omp.h>
-
-#define NUM_THREADS 4
-
-int main(){
-omp_set_num_threads(NUM_THREADS);
 #pragma omp parallel shared(n,a,b) private(i)
 {
  #pragma omp for
