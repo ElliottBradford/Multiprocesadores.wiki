@@ -237,3 +237,5 @@ O para el caso donde se use la librería `math.h`:\
 `gcc -fopenmp programa.c -lm`
 
 ## Acceso a organización de la memoria
+Hasta el momento se ha explorado el uso de openMp como herramienta para eficientar programas, no obstante, otro de los mecanismos que existen para cumplir esta labor es mediante técnicas de acceso a memoria. Es importante recordar que lso datos de cómputo son almacenados en la memoria caché y de ahí se almacenan en alguna memoria, si así es requerido. Por lo tanto se debe hacer uso eficiente del acceso a memoria, para arreglos bidimensionales existen las técnicas que se muestran a continuación:
+
