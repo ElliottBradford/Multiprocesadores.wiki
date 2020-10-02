@@ -54,9 +54,9 @@ return 0;
 
 Para el caso mostrado se desarrolla un programa que hace uso de 10 threads.
 
-**4. Directivas**\
+**4. Constructores**\
 `#pragma omp parallel`\
-Es la directiva principal de OpenMp, permite la ejecución del código mediante los threads establecidos anteriormente, por si sola permite que el código en su interior sea ejecutado por cada uno de los threads.
+Es el constructor principal de OpenMp, permite la ejecución del código mediante los threads establecidos anteriormente, por si solo permite que el código en su interior sea ejecutado por cada uno de los threads.
 
 ```C
 #include <stdio.h>
@@ -167,4 +167,4 @@ Permite determinar que secciones del programa son capaces de acceder a las varia
 }
 ```
 
-Para este caso el programa fuera de la directiva `#pragma omp parallel` es capaz de acceder al contenido de las variables `n`, `a` y `b`; pero no a la variable `i`.
+Para este caso el programa fuera del constructor `#pragma omp parallel` es capaz de acceder al contenido de las variables `n`, `a` y `b`; pero no a la variable `i`.
