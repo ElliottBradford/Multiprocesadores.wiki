@@ -147,3 +147,8 @@ omp_set_num_threads(NUM_THREADS);
 return 0;
 }
 ```
+
+**4. Claúsulas**
+Son atributos que tienen algunas funciones en omp.
+
+_Acceso a variables_ Permite determinar que secciones del programa son capaces de acceder a las variables dentro de los 
