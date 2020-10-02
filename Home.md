@@ -186,3 +186,9 @@ Retira las barreras temporales interpuestas por ciertos atributos de omp.
 Indica la forma como se dividen las iteraciones del for entre los threads. Cuenta con la siguiente lista de parámetros:
 **_schedule(**static**, tamaño)
 Las iteraciones se dividen según el tamaño, y la asignación se hace estáticamente a los threads. Si no se indica el tamaño se divide por igual entre los threads.
+**_schedule(**dynamic**, tamaño)
+Las iteraciones se dividen según el tamaño y se asignan a los threads dinámicamente cuando van acabando su trabajo.
+**_schedule(**guided**, tamaño)
+Las iteraciones se asignan dinámicamente a los threads pero con tamaños decrecientes, empezando en tamaño numiter/np y acabando en “tamaño”.
+**_schedule(**runtime**)
+Deja la decisión para el tiempo de ejecución, y se obtienen de la variable de entorno OMP_SCHEDULE.
