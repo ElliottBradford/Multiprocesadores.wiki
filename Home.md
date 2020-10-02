@@ -223,4 +223,4 @@ Si bien esta instrucción también entra en la categoria de constructor, se expl
 
 La importancia de esta claúsula radica en que se emplea en segmentos de código donde es importante que su ejecución respete su orden secuencial, por ejemplo la escritura a un archivo, edición de una imágen, entre otros.\
 
-Si bien existen más constructores y claúsulas, solo se muestran las más importantes y cuyo conocimiento es necesario para abordar los ejemplos de operaciones con matrices y transformación de imágenes.
+Si bien existen más constructores y claúsulas, solo se muestran las más importantes y cuyo conocimiento es necesario para abordar los ejemplos de operaciones con matrices y transformación de imágenes (los cuales serán abordados más adelante).
