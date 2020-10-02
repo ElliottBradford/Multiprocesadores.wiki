@@ -231,5 +231,7 @@ Si bien existen más constructores y claúsulas, solo se muestran las más impor
 Permiten identificar el número de threads en el proceso o bien el ID del thread que esta atendiendo la instrucción.
 
 **7. Compilar programa**
-Para compilar un código que emplea a OpenMp se sigue el mismo procedimiento para compilar un programa en C, agregando la instrucción `-fopenmp` antes del nombre del archivo. Se meustra la forma de compilar el archivo _programa.c_:\
-`gcc -fopenmp programa.c`
+Para compilar un programa que emplea a OpenMp se sigue el mismo procedimiento para compilar cualquier programa en C, agregando la instrucción `-fopenmp` antes del nombre del archivo. Se muestra la forma de compilar el archivo _programa.c_:\
+`gcc -fopenmp programa.c`\
+O para el caso donde se use la librería `math.h`:\
+`gcc -fopenmp programa.c -lm`
