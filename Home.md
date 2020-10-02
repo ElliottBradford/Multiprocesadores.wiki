@@ -235,3 +235,5 @@ Para compilar un programa que emplea a OpenMp se sigue el mismo procedimiento pa
 `gcc -fopenmp programa.c`\
 O para el caso donde se use la librería `math.h`:\
 `gcc -fopenmp programa.c -lm`
+
+## Acceso a organización de la memoria
