@@ -21,5 +21,11 @@ fin para
 
 # Código
 
+Si bien las matrices tienden a trabajarse como arreglos bidimensionales, con la finalidad de acceder más rápido a los arreglos estos se trabajaran de manera unidimensional mediante la siguiente equivalencia:
+
+```
+A[i][j] = A[(i * columnas) + j]
+```
+
 ## Sin paralelización ni técnicas de acceso a memoria
 
