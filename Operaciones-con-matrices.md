@@ -19,3 +19,7 @@ para i = 0 hasta m hacer
 fin para
 ```
 
+# Código
+
+## Sin paralelización ni técnicas de acceso a memoria
+
