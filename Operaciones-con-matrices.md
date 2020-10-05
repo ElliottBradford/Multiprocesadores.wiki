@@ -1,1 +1,1 @@
-texto
+Entre las operaciones que existen con matrices se reconocen la suma, resta, matriz inversa y la multiplicación de matrices; con la finalidad de indagar en las ventajas de la paralelización y las estrategias de acceso a memoria se elige la operación de multiplicación de matrices (debido a sus altos costos computacionales). Primeramente se describirá el algoritmo, y posteriormente se dará descripción detallada de cada una de las variantes del programa, finalmente se empleará el tiempo de ejecución como el parámetro de comparación entre los programas.
