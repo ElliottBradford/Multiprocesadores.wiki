@@ -29,3 +29,10 @@ A[i][j] = A[(i * columnas) + j]
 
 ## Sin paralelización ni técnicas de acceso a memoria
 
+Se importan las librerías necesarias para la operación del programa:
+
+```
+#include <stdio.h>
+#include <stdlib.h>
+#include <omp.h>
+```
