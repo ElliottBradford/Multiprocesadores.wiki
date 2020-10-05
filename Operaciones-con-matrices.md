@@ -1,3 +1,3 @@
 Entre las operaciones que existen con matrices se reconocen la suma, resta, matriz inversa y la multiplicación de matrices; con la finalidad de indagar en las ventajas de la paralelización y las estrategias de acceso a memoria se elige la operación de multiplicación de matrices (debido a sus altos costos computacionales). Primeramente se describirán los requerimientos del algoritmo, posteriormente se dará descripción detallada de cada una de las variantes del programa, finalmente se empleará el tiempo de ejecución como el parámetro de comparación entre los programas, todo con la finalidad de determinar cual de las opciones resulta ser la más eficiente para resolver la tarea en el sistema que se esta empleando (Raspberry pi 4).
 
-### Algoritmo
+# Algoritmo
