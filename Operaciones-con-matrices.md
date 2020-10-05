@@ -36,3 +36,16 @@ Se importan las librerías necesarias para la operación del programa:
 #include <stdlib.h>
 #include <omp.h>
 ```
+
+Se definen las variables de operación del programa, las cuales incluyen el archivo de texto (donde se escribiran los resultados de la operación), las variables para el control de tiempos, así como las dimensiones de las matrices (las cuales se definen en el máximo valor posible admitido por el sistemas, con la finalidad de maximizar el tiempo de computo):
+
+```C
+FILE* fptr;
+	fptr = fopen("matrix_result.txt", "w");
+	double t1, t2, time;
+	int m, n, p;
+	m = 100;
+	n = 100;
+	p = 100;
+	double A[m*n], B[n*p], C[m*p];
+```
