@@ -31,7 +31,7 @@ A[i][j] = A[(i * columnas) + j]
 
 Se importan las librerías necesarias para la operación del programa:
 
-```
+```C
 #include <stdio.h>
 #include <stdlib.h>
 #include <omp.h>
