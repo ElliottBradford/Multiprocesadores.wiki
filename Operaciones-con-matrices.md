@@ -38,6 +38,7 @@ Se importan las librerías necesarias para la operación del programa:
 ```
 
 Se definen las variables de operación del programa, las cuales incluyen el archivo de texto (donde se escribiran los resultados de la operación), las variables para el control de tiempos, así como las dimensiones de las matrices (las cuales se definen en el máximo valor posible admitido por el sistemas, con la finalidad de maximizar el tiempo de cómputo):
+***NOTA:** Se asumen matrices que trabajen de acuerdo a la restricción dimensional del algoritmo.
 
 ```C
 FILE* fptr;
