@@ -1,6 +1,21 @@
 Entre las operaciones que existen con matrices se reconocen la suma, resta, matriz inversa y la multiplicación de matrices; con la finalidad de indagar en las ventajas de la paralelización y las estrategias de acceso a memoria se elige la operación de multiplicación de matrices (debido a sus altos costos computacionales). Primeramente se describirán los requerimientos del algoritmo, posteriormente se dará descripción detallada de cada una de las variantes del programa, finalmente se empleará el tiempo de ejecución como el parámetro de comparación entre los programas; todo con la finalidad de determinar cual de las opciones resulta ser la más eficiente para resolver la tarea en el sistema que se esta empleando (Raspberry pi 4).
 
 # Algoritmo
-1. Se tienen dos matrices como entrada, cuyas dimensiones son filas1xcolumnas1 y filas2xcolumnas2 respectivamente.
-2. Para que la operación pueda efectuarse columnas1 debe ser igual a filas2.
-3. La matriz resultante cuenta con dimensiones filas1xcolumnas2.
+1. Se tienen dos matrices como entrada, cuyas dimensiones son m x n y r x p respectivamente.
+2. Para que la operación pueda efectuarse n debe ser igual a r.
+3. La matriz resultante cuenta con dimensiones m x p.
+4. El pseudocódigo de la operación se muestra a continuación:
+
+```
+//Multiplicación de matrices
+para i = 0 hasta m hacer
+ para z = 0 hasta p hacer
+  s <- 0
+  para j = 0 hasta n hacer
+   s <- A[i][j]*B[j][z] + s
+   fin para
+   C[i][z] <- z
+  fin para
+fin para
+```
+
