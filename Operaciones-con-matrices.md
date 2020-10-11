@@ -241,3 +241,5 @@ void row_matrix_multiplication(int i, int m, int n, int p, double A[m*n], double
 	}
 }
 ```
+
+***NOTA:** El código completo se puede consultar en la sección de `Code` bajo el nombre de `matrix_mul_p_uj.c`.
