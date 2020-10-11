@@ -216,3 +216,28 @@ printf("Time = %f\n",time);
 ```
 
 ***NOTA:** El código completo se puede consultar en la sección de `Code` bajo el nombre de `matrix_mul_p.c`. Los elementos del programa original que no se mencionaron (escritura de archivos, librerías) permanecen sin cambios.
+
+## Con paralelización, con técnicas de acceso a memoria
+
+Para esta sección solo se edita la función de multiplicación de matrices, por lo que será la única que reciba explicación.
+
+### Unrolled
+
+Como se carece del for sobre la variable i esta operación no es realizable.
+
+### Unrolled and Jammed
+
+Se aplica la técnica de unrolled and Jammed sobre la variable j (ya que aún cuenta con un ciclo for de control):
+
+```C
+void row_matrix_multiplication(int i, int m, int n, int p, double A[m*n], double B[n*p], double C[m*p]){
+	for(int j = 0; j < p; j+=2){
+		C[(i*p)+j] = 0;
+		C[(i*p)+j+1] = 0;
+		for(int k = 0; k < n; k++){
+			C[(i*p)+j] += (A[(i*n)+k]*B[(k*p)+j]);
+			C[(i*p)+j+1] += (A[(i*n)+k]*B[(k*p)+j+1]);
+		}
+	}
+}
+```
