@@ -110,3 +110,4 @@ Finalmente, se escribe la matriz resultante en el archivo (pasando como parámet
 write_file(fptr, m, p, C);
 fclose(fptr);
 ```
+***NOTA:** El código completo se puede consultar en la sección de `Code` bajo el nombre de `matrix_mul.c`.
