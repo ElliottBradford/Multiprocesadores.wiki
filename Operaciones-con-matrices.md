@@ -243,3 +243,7 @@ void row_matrix_multiplication(int i, int m, int n, int p, double A[m*n], double
 ```
 
 ***NOTA:** El código completo se puede consultar en la sección de `Code` bajo el nombre de `matrix_mul_p_uj.c`.
+
+# Resultados
+
+Despúes de compilar y ejecutar cada una de las variantes, se obtuvo que el menor tiempo de ejecución d ela operación de multiplicación lo tiene la variante de Unrolled and Jammed con 6 threats, por lo que resulta la opción más viable para ser implementada (para el caso del sistema que se esta usando, los resultados pueden variar dependiendo del sistema operativo, características y tareas en ejecución del quipo que se esta empleando).
