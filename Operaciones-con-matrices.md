@@ -188,7 +188,7 @@ Con la finalidad de paralelizar el proceso se le asigna a los thread una fila la
 
 ```C
 void row_matrix_multiplication(int i, int m, int n, int p, double A[m*n], double B[n*p], double C[m*p]){
-	for(int j = 0; j < p; j+=+){
+	for(int j = 0; j < p; j++){
 		C[(i*p)+j] = 0;
 		for(int k = 0; k < n; k++){
 			C[(i*p)+j] += (A[(i*n)+k]*B[(k*p)+j]);
