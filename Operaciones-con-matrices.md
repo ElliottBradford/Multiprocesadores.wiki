@@ -112,4 +112,8 @@ fclose(fptr);
 ```
 ***NOTA:** El código completo se puede consultar en la sección de `Code` bajo el nombre de `matrix_mul.c`.
 
-Despúes de compilar y ejecutar el código se obtiene un tiempo de ejecución de `0.034700 s`.
+## Sin paralelización, con técnicas de acceso a memoria
+
+Para esta sección solo se edita la función de multiplicación de matrices, por lo que será la única que reciba explicación.
+
+# Unrolled
