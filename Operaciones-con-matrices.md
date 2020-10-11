@@ -246,4 +246,12 @@ void row_matrix_multiplication(int i, int m, int n, int p, double A[m*n], double
 
 # Resultados
 
-Despúes de compilar y ejecutar cada una de las variantes, se obtuvo que el menor tiempo de ejecución d ela operación de multiplicación lo tiene la variante de Unrolled and Jammed con 6 threats, por lo que resulta la opción más viable para ser implementada (para el caso del sistema que se esta usando, los resultados pueden variar dependiendo del sistema operativo, características y tareas en ejecución del quipo que se esta empleando).
+Despúes de compilar y ejecutar cada una de las variantes, se obtuvieron los siguientes tiempos:
+
+1.Normal: 0.034700
+2.Unrolled: 0.035750
+3.Unrolled and Jammed: 0.031170
+4.Paralelizado con 6 threads: 0.029329
+5.Unrolled and Jammed con 6 threads: 0.020094
+
+Se puede observar que el menor tiempo de ejecución de la operación de multiplicación lo tiene la variante de Unrolled and Jammed con 6 threats, por lo que resulta la opción más viable para ser implementada (para el caso del sistema que se esta usando, los resultados pueden variar dependiendo del sistema operativo, características y tareas en ejecución del equipo que se esta empleando). Se puede observar como, para este caso, las herramientas de paralelización y accesoa  memoria permiten eficientar las operaciones.
