@@ -164,7 +164,21 @@ void matrix_multiplication(int m, int n, int p, double A[m*n], double B[n*p], do
 
 ## Sin paralelización, sin técnicas de acceso a memoria
 
-Se define el número de threads a utilizar por el programa 8despúes de pruebas heurísticas se obtuvo que la mayor eficiencia es con el valor de 6):
+Se define el número de threads a utilizar por el programa (despúes de pruebas heurísticas se obtuvo que la mayor eficiencia es con el valor de 6):
 
 ```C
+#define NUM_THREADS 10
+```
+
+La declaración de variables se reestructura del siguiente modo:
+
+```C
+FILE* fptr;
+fptr = fopen("matrix_result.txt", "w");
+double t1, t2, time;
+int m, n, p;
+m = 100;
+n = 100;
+p = 100;
+double A[m*n], B[n*p], C[m*p];
 ```
