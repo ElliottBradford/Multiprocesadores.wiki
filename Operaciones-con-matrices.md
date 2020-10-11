@@ -159,3 +159,5 @@ void matrix_multiplication(int m, int n, int p, double A[m*n], double B[n*p], do
 	}
 }
 ```
+
+***NOTA:** El código completo se puede consultar en la sección de `Code` bajo el nombre de `matrix_mul_uj.c`.
