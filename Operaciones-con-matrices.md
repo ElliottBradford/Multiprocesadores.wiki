@@ -118,7 +118,7 @@ Para esta sección solo se edita la función de multiplicación de matrices, por
 
 ### Unrolled
 
-Se aplica la técnica de unrolled sobre la variable j (ya que no se encuentra sometida a una multiplicación, lo que facilita los cálculos).
+Se aplica la técnica de unrolled sobre la variable j (ya que no se encuentra sometida a una multiplicación, lo que facilita los cálculos):
 
 ```C
 void matrix_multiplication(int m, int n, int p, double A[m*n], double B[n*p], double C[m*p]){
@@ -138,3 +138,7 @@ void matrix_multiplication(int m, int n, int p, double A[m*n], double B[n*p], do
 	}
 }
 ```
+
+### Unrolled and Jammed
+
+Se aplica la técnica de unrolled and Jammed sobre la variable j (ya que no se encuentra sometida a una multiplicación, lo que facilita los cálculos):
