@@ -111,3 +111,5 @@ write_file(fptr, m, p, C);
 fclose(fptr);
 ```
 ***NOTA:** El código completo se puede consultar en la sección de `Code` bajo el nombre de `matrix_mul.c`.
+
+Despúes de compilar y ejecutar el código se obtiene un tiempo de ejecución de `0.034700 s`.
