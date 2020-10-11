@@ -117,3 +117,24 @@ fclose(fptr);
 Para esta sección solo se edita la función de multiplicación de matrices, por lo que será la única que reciba explicación.
 
 ### Unrolled
+
+Se aplica la técnica de unrolled sobre la variable j (ya que no se encuentra sometida a una multiplicación, lo que facilita los cálculos).
+
+```C
+void matrix_multiplication(int m, int n, int p, double A[m*n], double B[n*p], double C[m*p]){
+	for(int j = 0; j < p; j+=2){
+		for(int i = 0; i < m; i++){
+			C[(i*p)+j] = 0;
+			for(int k = 0; k < n; k++){
+				C[(i*p)+j] += (A[(i*n)+k]*B[(k*p)+j]);
+			}
+		}
+		for(int i = 0; i < m; i++){
+			C[(i*p)+j+1] = 0;
+			for(int k = 0; k < n; k++){
+				C[(i*p)+j+1] += (A[(i*n)+k]*B[(k*p)+j+1]);
+			}
+		}
+	}
+}
+```
