@@ -167,12 +167,13 @@ void matrix_multiplication(int m, int n, int p, double A[m*n], double B[n*p], do
 Se define el número de threads a utilizar por el programa (despúes de pruebas heurísticas se obtuvo que la mayor eficiencia es con el valor de 6):
 
 ```C
-#define NUM_THREADS 10
+#define NUM_THREADS 6
 ```
 
 La declaración de variables se reestructura del siguiente modo:
 
 ```C
+omp_set_num_threads(NUM_THREADS);
 FILE* fptr;
 fptr = fopen("matrix_result.txt", "w");
 double t1, t2, time;
@@ -181,4 +182,35 @@ m = 100;
 n = 100;
 p = 100;
 double A[m*n], B[n*p], C[m*p];
+```
+
+Con la finalidad de paralelizar el proceso se le asigna a los thread una fila la cual operar, para ello se define la función siguiente (la cual reemplaza a `matrix_multiplication`):
+
+```C
+void row_matrix_multiplication(int i, int m, int n, int p, double A[m*n], double B[n*p], double C[m*p]){
+	for(int j = 0; j < p; j+=+){
+		C[(i*p)+j] = 0;
+		for(int k = 0; k < n; k++){
+			C[(i*p)+j] += (A[(i*n)+k]*B[(k*p)+j]);
+		}
+	}
+}
+```
+
+Como se puede observar desaparece el for de la variable i debido a que esta ya estará dada por el thread
+
+Se hace llamado a la función empleando las directivas de OpenMp, a su vez se evalua su tiempo de ejecución:
+
+```C
+t1 = omp_get_wtime();
+#pragma omp parallel
+{
+	#pragma omp for
+	for(int i = 0; i < m; i++)
+		row_matrix_multiplication(i, m, n, p, A, B, C);
+		
+}
+t2 = omp_get_wtime();
+time = t2 - t1;
+printf("Time = %f\n",time);
 ```
