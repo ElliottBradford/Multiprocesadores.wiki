@@ -162,7 +162,7 @@ void matrix_multiplication(int m, int n, int p, double A[m*n], double B[n*p], do
 
 ***NOTA:** El código completo se puede consultar en la sección de `Code` bajo el nombre de `matrix_mul_uj.c`.
 
-## Sin paralelización, sin técnicas de acceso a memoria
+## Con paralelización, sin técnicas de acceso a memoria
 
 Se define el número de threads a utilizar por el programa (despúes de pruebas heurísticas se obtuvo que la mayor eficiencia es con el valor de 6):
 
@@ -197,7 +197,7 @@ void row_matrix_multiplication(int i, int m, int n, int p, double A[m*n], double
 }
 ```
 
-Como se puede observar desaparece el for de la variable i debido a que esta ya estará dada por el thread
+Como se puede observar desaparece el for de la variable i debido a que esta ya estará dada por el thread.
 
 Se hace llamado a la función empleando las directivas de OpenMp, a su vez se evalua su tiempo de ejecución:
 
@@ -214,3 +214,5 @@ t2 = omp_get_wtime();
 time = t2 - t1;
 printf("Time = %f\n",time);
 ```
+
+***NOTA:** El código completo se puede consultar en la sección de `Code` bajo el nombre de `matrix_mul_p.c`. Los elementos del programa original que no se mencionaron (escritura de archivos, librerías) permanecen sin cambios.
