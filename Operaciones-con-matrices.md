@@ -65,3 +65,18 @@ for(int i = 0; i < n; i++){
 	}
 }
 ```
+
+Partiendo del pseudocódigo se genera una función que efectúe la multiplicación de matrices:
+
+```C
+void matrix_multiplication(int m, int n, int p, double A[m*n], double B[n*p], double C[m*p]){
+	for(int i = 0; i < m; i++){
+		for(int j = 0; j < p; j++){
+			C[(i*p)+j] = 0;
+			for(int k = 0; k < n; k++){
+				C[(i*p)+j] += (A[(i*n)+k]*B[(k*p)+j]);
+			}
+		}
+	}
+}
+```
