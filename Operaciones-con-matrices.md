@@ -255,3 +255,6 @@ Despúes de compilar y ejecutar cada una de las variantes, se obtuvieron los sig
 5.Unrolled and Jammed con 6 threads: 0.020094 s
 
 Se puede observar que el menor tiempo de ejecución de la operación de multiplicación lo tiene la variante de Unrolled and Jammed con 6 threats, por lo que resulta la opción más viable para ser implementada (para el caso del sistema que se esta usando, los resultados pueden variar dependiendo del sistema operativo, características y tareas en ejecución del equipo que se esta empleando). Se puede apreciar como no todas las herramientas de paralelización y acceso a memoria garantizan un tiempo de ejecución menor, por lo que es necesario seleccionar la que mejores resultados presente para la tarea que se pretende resolver.
+
+[[Home|Home]]\
+[[Transformación de imágenes|Transformación de imágenes]] 
