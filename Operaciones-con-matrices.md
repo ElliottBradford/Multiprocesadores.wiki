@@ -80,3 +80,33 @@ void matrix_multiplication(int m, int n, int p, double A[m*n], double B[n*p], do
 	}
 }
 ```
+
+Se mide el tiempo de ejecución de la operación de multiplicación:
+
+```C
+t1 = omp_get_wtime();
+matrix_multiplication(m, n, p, A, B, C);
+t2 = omp_get_wtime();
+time = t2 - t1;
+printf("Time = %f\n",time);
+```
+
+Se prepara una función para la escritura de los valores en el archivo:
+
+```C
+void write_file(FILE* fptr, int m, int p, double A[m*p]){
+	for(int i = 0; i < m; i++){
+		for(int j = 0; j < p; j++){
+			fprintf(fptr, "%f ", A[(i*p)+j]);
+		}
+		fprintf(fptr, "\n");
+	}
+}
+```
+
+Finalmente, se escribe la matriz resultante en el archivo, y este se cierra:
+
+```C
+write_file(fptr, m, p, C);
+fclose(fptr);
+```
