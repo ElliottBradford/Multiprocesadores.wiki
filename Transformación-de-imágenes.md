@@ -100,6 +100,8 @@ fclose(image);
 fclose(outputImage);
 ```
 
+El código completo se encuentra en la sección de `Code` bajo el nombre de `image_transform_sm_sp.c`
+
 La imagen obtenida a la salida es la siguiente:
 
 ![](https://github.com/ElliottBradford/Multiprocesadores/blob/main/results1.bmp)
