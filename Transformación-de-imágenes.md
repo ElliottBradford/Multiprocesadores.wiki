@@ -8,7 +8,7 @@ La imagen a emplear es la siguiente:
 
 ![](https://github.com/ElliottBradford/Multiprocesadores/blob/main/sample.bmp)
 
-Se puede encontrar en la carpeta `Code` bajo el nombre de `sample.bmp`
+Se puede encontrar en la sección `Code` bajo el nombre de `sample.bmp`
 
 # Sin usar malloc
 
