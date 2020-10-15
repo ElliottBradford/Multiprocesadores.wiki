@@ -130,3 +130,34 @@ double t1, t2, time;
 int pivot = 0;
 unsigned char xx[54];
 ```
+
+Empleando las directivas de openMp se encapsula la operación:
+
+```C
+int count = 0;
+t1 = omp_get_wtime();
+#pragma omp parallel
+{
+ #pragma omp for
+ for(int i = 0; i < ((ancho*3)+pivot)*alto; i+=3){
+  b = fgetc(image);
+  g = fgetc(image);
+  r = fgetc(image);
+  unsigned char pixel = 0.21*r+0.72*g+0.07*b;
+  fputc(pixel, outputImage);
+  fputc(pixel, outputImage);
+  fputc(pixel, outputImage);		
+  count += 3;
+  if(count == ancho*3){
+   for(int j = 0; j < pivot; j++){
+    fputc(fgetc(image), outputImage);
+   }
+   i+=pivot;
+   count = 0;
+  }
+ }
+}
+t2 = omp_get_wtime();
+time = t2 - t1;
+printf("Time = %f\n",time);
+```
