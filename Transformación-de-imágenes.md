@@ -24,5 +24,28 @@ Se importan las librerías:
 #include <omp.h>
 ```
 
-Se declaran las vair
+Se declaran las variables del programa:
+
+```C
+FILE *image, *outputImage, *lecturas;
+image = fopen("sample.bmp","rb");          //Imagen original a transformar
+outputImage = fopen("img3_dd.bmp","wb");    //Imagen transformada
+long ancho;
+long alto;
+unsigned char r, g, b;               //Pixel
+double t1, t2, time;
+int pivot = 0;
+unsigned char xx[54];
+```
+
+El arreglo `xx` almacenará la información del encabezado de la imagen, `pivot` almacenará el número necesario para lograr que las direcciones de memoria sean multiplos de 4.
+
+Se lee el encabezado, a su vez se escrine en la imagen de salida:
+
+```C
+for(int i=0; i<54; i++) {
+      xx[i] = fgetc(image);
+      fputc(xx[i], outputImage);   //Copia cabecera a nueva imagen
+    }
+```
 
