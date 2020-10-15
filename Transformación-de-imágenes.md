@@ -40,7 +40,7 @@ unsigned char xx[54];
 
 El arreglo `xx` almacenará la información del encabezado de la imagen, `pivot` almacenará el número necesario para lograr que las direcciones de memoria sean multiplos de 4.
 
-Se lee el encabezado, a su vez se escrine en la imagen de salida:
+Se lee el encabezado, a su vez se escribe en la imagen de salida:
 
 ```C
 for(int i=0; i<54; i++) {
