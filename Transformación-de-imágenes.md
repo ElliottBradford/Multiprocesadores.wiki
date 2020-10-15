@@ -93,3 +93,10 @@ time = t2 - t1;
 printf("Time = %f\n",time);
 ```
 
+Como paso final se cierran los archivos de ambas imágenes:
+
+```C
+fclose(image);
+fclose(outputImage);
+```
+
