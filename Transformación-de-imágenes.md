@@ -16,3 +16,13 @@ La escritura al archivo se efectua conforme se va haciendo la lectura del mismo.
 
 ## Sin paralelizar
 
+Se importan las librerías:
+
+```C
+#include <stdio.h>
+#include <stdlib.h>
+#include <omp.h>
+```
+
+Se declaran las vair
+
