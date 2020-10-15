@@ -64,7 +64,7 @@ while(((ancho*3)+pivot)%4 != 0){
     }
 ```
 
-Se efectua la transformación de la imagen, se efectua la transformación mediante la ponderación propuesta (basada en la intensidad de cada color), el valor resultante se escribe tres veces debido a que se deben editar los tres valores RGB; finalmente, se completa con ceros la columna de ser necesario para lograr la divisibilidad entre 4:
+Se efectua la transformación de la imagen, esta se hace mediante la ponderación propuesta (basada en la intensidad de cada color), el valor resultante se escribe tres veces debido a que se deben editar los tres valores RGB; finalmente, se completa con ceros la columna de ser necesario para lograr la divisibilidad entre 4:
 
 ```C
 int count = 0;
