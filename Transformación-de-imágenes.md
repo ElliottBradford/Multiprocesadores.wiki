@@ -1,1 +1,1 @@
-texto
+Una imágen de dimensiones mxn se entiende como una matriz de n filas por m columnas, donde cada uno de los elementos de la matriz es llamado pixel. Cada pixel contiene información de la intensidad de color rojo, verde y azul (RGB por sus siglas en inglés), las imagenes que se manipularan en esta sección se encuentran en formato BMP, con la finalidad de facilitar su manipulación en un archivo C.
