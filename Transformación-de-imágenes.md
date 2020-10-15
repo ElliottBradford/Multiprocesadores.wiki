@@ -100,3 +100,6 @@ fclose(image);
 fclose(outputImage);
 ```
 
+La imagen obtenida a la salida es la siguiente:
+
+![](https://github.com/ElliottBradford/Multiprocesadores/blob/main/results1.bmp)
