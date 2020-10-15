@@ -49,3 +49,18 @@ for(int i=0; i<54; i++) {
     }
 ```
 
+Se calcula ancho y alto de la imágen con base en información del encabezado:
+
+```C
+ancho = (long)xx[21]*(long)xx[20]*65536+(long)xx[19]*256+(long)xx[18];
+alto = (long)xx[24]*65536+(long)xx[23]*256+(long)xx[22];
+```
+
+Se calcula el número de columnas adicionales a agregar para obtener el múltiplo de 4 más cercano:
+
+```C
+while(((ancho*3)+pivot)%4 != 0){
+        pivot++;
+    }
+```
+
