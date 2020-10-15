@@ -12,5 +12,7 @@ Se puede encontrar en la carpeta `Code` bajo el nombre de `sample.bmp`
 
 # Sin usar malloc
 
+La escritura al archivo se efectua conforme se va haciendo la lectura.
+
 ## Sin paralelizar
 
