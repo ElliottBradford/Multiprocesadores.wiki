@@ -100,8 +100,10 @@ fclose(image);
 fclose(outputImage);
 ```
 
-El código completo se encuentra en la sección de `Code` bajo el nombre de `image_transform_sm_sp.c`
+***Nota:** El código completo se encuentra en la sección de `Code` bajo el nombre de `image_transform_sm_sp.c`.
 
 La imagen obtenida a la salida es la siguiente:
 
 ![](https://github.com/ElliottBradford/Multiprocesadores/blob/main/results1.bmp)
+
+El tiempo de ejecución de la transformación fue de `0.122553 s` para el sistema que se esta empleando. Con base en los resultados se concluye que la transformación fue correcta.
