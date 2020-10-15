@@ -64,3 +64,32 @@ while(((ancho*3)+pivot)%4 != 0){
     }
 ```
 
+Se efectua la transformación de la imagen, se efectua la transformación mediante la ponderación propuesta (basada en la intensidad de cada color), el valor resultante se escribe tres veces debido a que se deben editar los tres valores RGB; finalmente, se completa con ceros la columna de ser necesario para lograr la divisibilidad entre 4:
+
+```C
+int count = 0;
+    t1 = omp_get_wtime();
+    for(int i = 0; i < ((ancho*3)+pivot)*alto; i+=3){
+            b = fgetc(image);
+            g = fgetc(image);
+            r = fgetc(image);
+            unsigned char pixel = 0.21*r+0.72*g+0.07*b;
+            fputc(pixel, outputImage);
+            fputc(pixel, outputImage);
+            fputc(pixel, outputImage);
+            
+            count += 3;
+            if(count == ancho*3){
+				for(int j = 0; j < pivot; j++){
+					fputc(fgetc(image), outputImage);
+				}
+                i+=pivot;
+                count = 0;
+            }
+    }
+    
+    t2 = omp_get_wtime();
+    time = t2 - t1;
+	printf("Time = %f\n",time);
+```
+
