@@ -4,5 +4,13 @@ Un archivo BMP consta de 54 bytes que componen su encabezado, el resto de los by
 
 Con la finalidad de apreciar las ventajas del uso de threads en la transformación de imagenes se muestra un código que transforma una imágen de color a blanco y negro. Se comparan los resultados obtenidos usando, y sin usar, malloc para almacenar la imágen.
 
-![oli](https://github.com/ElliottBradford/Multiprocesadores/blob/main/sample.bmp)
+La imagen a emplear es la siguiente:
+
+![](https://github.com/ElliottBradford/Multiprocesadores/blob/main/sample.bmp)
+
+Se puede encontrar en la carpeta `Code` bajo el nombre de `sample.bmp`
+
+# Sin usar malloc
+
+## Sin paralelizar
 
