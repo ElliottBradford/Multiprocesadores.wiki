@@ -107,3 +107,26 @@ La imagen obtenida a la salida es la siguiente:
 ![](https://github.com/ElliottBradford/Multiprocesadores/blob/main/results1.bmp)
 
 El tiempo de ejecución de la transformación fue de `0.122553 s` para el sistema que se esta empleando. Con base en los resultados se concluye que la transformación fue correcta.
+
+## Con paralelización
+
+Se define el número de threads a utilizar por el programa (despúes de pruebas heurísticas se obtuvo que la mayor eficiencia es con el valor de 6):
+
+```C
+#define NUM_THREADS 6
+```
+
+Se reestrcutura la definición de variables para asignar el número de threads:
+
+```C
+omp_set_num_threads(NUM_THREADS);
+FILE *image, *outputImage, *lecturas;
+image = fopen("sample.bmp","rb");          //Imagen original a transformar
+outputImage = fopen("img3_dd.bmp","wb");    //Imagen transformada
+long ancho;
+long alto;
+unsigned char r, g, b;               //Pixel
+double t1, t2, time;
+int pivot = 0;
+unsigned char xx[54];
+```
