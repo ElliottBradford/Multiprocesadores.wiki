@@ -331,3 +331,11 @@ int count = 0;
     time = t2 - t1;
 	printf("Time = %f\n",time);
 ```
+
+***Nota:** El código completo se encuentra en la sección de `Code` bajo el nombre de `image_transform_m_p.c`.
+
+La imagen obtenida a la salida es la siguiente:
+
+![](https://github.com/ElliottBradford/Multiprocesadores/blob/main/results4.bmp)
+
+El tiempo de ejecución de la transformación fue de `0.069498 s` para el sistema que se esta empleando.
