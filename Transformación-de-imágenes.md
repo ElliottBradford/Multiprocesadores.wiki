@@ -260,3 +260,13 @@ t2 = omp_get_wtime();
 time = t2 - t1;
 printf("Time = %f\n",time);
 ```
+
+Se escriben los valores resultantes en el archivo de salida, a su vez se cierran los archivos y se libera la memoria:
+
+```C
+for(int i = 0; i < ((ancho*3)+pivot)*alto; i++){
+        fputc(*(arr_out + i), outputImage);}
+    
+fclose(image);
+fclose(outputImage);
+```
