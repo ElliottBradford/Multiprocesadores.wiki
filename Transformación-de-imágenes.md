@@ -175,3 +175,51 @@ El tiempo de ejecución de la transformación fue de `0.783187 s` para el sistem
 Se almacenan los valores leídos del archivo en dos arreglos, uno que contiene a la imagen de entrada y otro que alberga la imagen de salida.
 
 ## Sin paralelizar
+
+Se importan las librerías:
+
+```C
+#include <stdio.h>
+#include <stdlib.h>
+#include <omp.h>
+```
+
+Se declaran las variables del programa:
+
+```C
+FILE *image, *outputImage, *lecturas;
+image = fopen("sample.bmp","rb");          //Imagen original a transformar
+outputImage = fopen("img3_dd.bmp","wb");    //Imagen transformada
+long ancho;
+long alto;
+unsigned char r, g, b;               //Pixel
+double t1, t2, time;
+int pivot = 0;
+unsigned char xx[54];
+```
+
+El arreglo `xx` almacenará la información del encabezado de la imagen, `pivot` almacenará el número necesario para lograr que las direcciones de memoria sean multiplos de 4.
+
+Se lee el encabezado, a su vez se escribe en la imagen de salida:
+
+```C
+for(int i=0; i<54; i++) {
+      xx[i] = fgetc(image);
+      fputc(xx[i], outputImage);   //Copia cabecera a nueva imagen
+    }
+```
+
+Se calcula ancho y alto de la imágen con base en información del encabezado:
+
+```C
+ancho = (long)xx[21]*(long)xx[20]*65536+(long)xx[19]*256+(long)xx[18];
+alto = (long)xx[24]*65536+(long)xx[23]*256+(long)xx[22];
+```
+
+Se calcula el número de columnas adicionales a agregar para obtener el múltiplo de 4 más cercano:
+
+```C
+while(((ancho*3)+pivot)%4 != 0){
+        pivot++;
+    }
+```
