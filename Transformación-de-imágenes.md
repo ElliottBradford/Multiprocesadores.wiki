@@ -223,3 +223,15 @@ while(((ancho*3)+pivot)%4 != 0){
         pivot++;
     }
 ```
+
+Se declaran los arreglos para las imagenes, a su vez estos son llenados (la importancia del arreglo de salido radica en que almacena los valores adicionales que permiten la divisibilidad entre 4):
+
+```C
+unsigned char* arr_in = (unsigned char*)malloc(((ancho*3)+pivot)*alto*sizeof(unsigned char));
+unsigned char* arr_out = (unsigned char*)malloc(((ancho*3)+pivot)*alto*sizeof(unsigned char));
+    
+for(int i = 0; i < ((ancho*3)+pivot)*alto; i++){
+ *(arr_in + i) = fgetc(image);
+ *(arr_out + i) = *(arr_in + i);
+}
+```
