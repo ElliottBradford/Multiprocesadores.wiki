@@ -345,3 +345,6 @@ El tiempo de ejecución de la transformación fue de `0.069498 s` para el sistem
 # Resultados
 
 Se puede observar que para esta operación de transformación la solución más viable es el uso de malloc sin paralelización. Debido a la sencillez de esta operación los threads no resultaron ser una opción viable, no obstante conforme aumente la complejidad la paralelización puede ofrecer mejores resultados.
+
+[[Home|Home]]\
+[[Operaciones con matrices|Operaciones con matrices]]
