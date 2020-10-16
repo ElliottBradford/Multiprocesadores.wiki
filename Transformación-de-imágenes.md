@@ -278,3 +278,56 @@ La imagen obtenida a la salida es la siguiente:
 ![](https://github.com/ElliottBradford/Multiprocesadores/blob/main/results3.bmp)
 
 El tiempo de ejecución de la transformación fue de `0.034909 s` para el sistema que se esta empleando. Con base en los resultados se concluye que la transformación fue correcta.
+
+Se define el número de threads a utilizar por el programa (despúes de pruebas heurísticas se obtuvo que la mayor eficiencia es con el valor de 6):
+
+```C
+#define NUM_THREADS 6
+```
+
+Se reestrcutura la definición de variables para asignar el número de threads:
+
+```C
+omp_set_num_threads(NUM_THREADS);
+FILE *image, *outputImage, *lecturas;
+image = fopen("sample.bmp","rb");          //Imagen original a transformar
+outputImage = fopen("img3_dd.bmp","wb");    //Imagen transformada
+long ancho;
+long alto;
+unsigned char r, g, b;               //Pixel
+double t1, t2, time;
+int pivot = 0;
+unsigned char xx[54];
+```
+
+Empleando las directivas de openMp se encapsula la operación:
+
+```C
+int count = 0;
+    t1 = omp_get_wtime();
+    #pragma omp parallel
+    {
+		#pragma omp for ordered
+		for(int i = 0; i < ((ancho*3)+pivot)*alto; i+=3){
+				b = *(arr_in + i);
+				g = *(arr_in + i + 1);
+				r = *(arr_in + i + 2);
+				unsigned char pixel = 0.21*r+0.72*g+0.07*b;
+				*(arr_out + i) = pixel;
+				*(arr_out + i + 1) = pixel;
+				*(arr_out + i + 2) = pixel;
+				
+				#pragma omp ordered
+				{
+				count += 3;
+				if(count == ancho*3){
+					i+=pivot;
+					count = 0;
+				}
+			}
+		}
+	}
+    t2 = omp_get_wtime();
+    time = t2 - t1;
+	printf("Time = %f\n",time);
+```
