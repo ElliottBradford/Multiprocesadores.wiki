@@ -279,6 +279,8 @@ La imagen obtenida a la salida es la siguiente:
 
 El tiempo de ejecución de la transformación fue de `0.034909 s` para el sistema que se esta empleando. Con base en los resultados se concluye que la transformación fue correcta.
 
+## Con paralelización
+
 Se define el número de threads a utilizar por el programa (despúes de pruebas heurísticas se obtuvo que la mayor eficiencia es con el valor de 6):
 
 ```C
