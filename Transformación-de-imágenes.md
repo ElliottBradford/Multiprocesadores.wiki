@@ -341,3 +341,7 @@ La imagen obtenida a la salida es la siguiente:
 ![](https://github.com/ElliottBradford/Multiprocesadores/blob/main/results4.bmp)
 
 El tiempo de ejecución de la transformación fue de `0.069498 s` para el sistema que se esta empleando.
+
+# Resultados
+
+Se puede observar que para esta operación de transformación la solución más viable es el uso de malloc sin paralelización. Debido a la sencillez de esta operación los threads no resultaron ser una opción viable, no obstante conforme aumente la complejidad la paralelización puede ofrecer mejores resultados.
