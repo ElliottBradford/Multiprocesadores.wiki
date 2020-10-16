@@ -224,7 +224,7 @@ while(((ancho*3)+pivot)%4 != 0){
     }
 ```
 
-Se declaran los arreglos para las imagenes, a su vez estos son llenados (la importancia del arreglo de salido radica en que almacena los valores adicionales que permiten la divisibilidad entre 4):
+Se declaran los arreglos para las imágenes, a su vez, estos son llenados (la importancia del arreglo de salido radica en que almacena los valores adicionales que permiten la divisibilidad entre 4):
 
 ```C
 unsigned char* arr_in = (unsigned char*)malloc(((ancho*3)+pivot)*alto*sizeof(unsigned char));
@@ -234,4 +234,29 @@ for(int i = 0; i < ((ancho*3)+pivot)*alto; i++){
  *(arr_in + i) = fgetc(image);
  *(arr_out + i) = *(arr_in + i);
 }
+```
+
+Se efectua la transformación de la imagen, ahora tomando lso valores del arreglo de entrada y escribiendo los resultados en el arreglo de salida (las consideraciones dimencionales y de divisibilidad mencionadas anteriormente se continuan aplicando):
+
+```C
+int count = 0;
+t1 = omp_get_wtime();
+for(int i = 0; i < ((ancho*3)+pivot)*alto; i+=3){
+ b = *(arr_in + i);
+ g = *(arr_in + i + 1);
+ r = *(arr_in + i + 2);
+ unsigned char pixel = 0.21*r+0.72*g+0.07*b;
+ *(arr_out + i) = pixel;
+ *(arr_out + i + 1) = pixel;
+ *(arr_out + i + 2) = pixel;
+				
+ count += 3;
+ if(count == ancho*3){
+  i+=pivot;
+  count = 0;
+ }
+}
+t2 = omp_get_wtime();
+time = t2 - t1;
+printf("Time = %f\n",time);
 ```
