@@ -170,8 +170,8 @@ La imagen obtenida a la salida es la siguiente:
 
 El tiempo de ejecución de la transformación fue de `0.783187 s` para el sistema que se esta empleando. Se puede observar que el resultado no es correcto, esto debido a que los threads no entran de forma ordenada, lo que se traduce en que leen información que no corresponde al respectivo pixel del for; por otro lado, el tiempo incrementa debido a que tienen un archivo como recurso compartido, por lo que deben esperar a que este disponible para usarlo. Se podría resolver los problemas mediante la directiva ordered, pero ello implicaría encapsular todo el interior del for en ella, lo que vuelve inútil la paralelización.
 
-# Sin usar malloc
+# Usando malloc
 
-Se almacenan los valores leídos del archivo en dos arreglos, uno que contienen a la imagen de entrada y otro que albergue la imagen de salida.
+Se almacenan los valores leídos del archivo en dos arreglos, uno que contiene a la imagen de entrada y otro que alberga la imagen de salida.
 
 ## Sin paralelizar
